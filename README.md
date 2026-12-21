@@ -1,381 +1,237 @@
-**CPI Inflation Analysis Using Excel**
-**Project Overview**
+# **CPI Inflation Analysis Using Excel**
 
-This project is about analyzing inflation trends in India using Consumer Price Index (CPI) data.
+## **Project Overview**
 
-Inflation means an increase in the prices of goods and services over time. CPI helps us understand how the prices of everyday items such as food, fuel, clothing, transportation, and healthcare change.
+This project focuses on analyzing inflation trends in India using **Consumer Price Index (CPI)** data. Inflation measures the increase in the prices of goods and services over time, and CPI helps us understand how the prices of everyday essentials—such as food, fuel, clothing, transportation, and healthcare—change.
 
-In this project, I worked with CPI data to understand inflation trends in India and identify which categories experienced significant price changes.
+In this project, I used **Microsoft Excel** to clean the dataset, perform calculations, analyze trends, and answer five key analytical questions. The main objective was to evaluate how inflation evolved over time, determine which categories contributed the most to the analysis, and examine how major events—such as the COVID-19 pandemic and fluctuations in crude oil prices—related to consumer price movements.
 
-I used Microsoft Excel to clean the data, perform calculations, analyze trends, and answer five important questions.
+---
 
-The main objective was to understand how inflation changed over time, which categories contributed the most to the analysis, and how major events such as COVID-19 and changes in crude oil prices were related to price movements.
+## **Tools & Skills Used**
 
-Tools Used
-Microsoft Excel
-Data Cleaning
-Pivot Tables
-Excel Formulas
-Data Analysis
-Percentage Calculations
-Correlation Analysis
-Data Visualization
-Dataset Information
+* **Microsoft Excel**
+* Data Cleaning & Preparation
+* Pivot Tables
+* Excel Formulas & Percentage Calculations
+* Correlation Analysis (`CORREL`)
+* Trend Analysis & Data Visualization
 
-**The dataset contains information about CPI in India from January 2013 to May 2023.**
+---
 
-It includes three sectors:
+## **Dataset Information**
 
-Rural
-Urban
-Rural + Urban (Combined)
+The dataset contains India's CPI data from **January 2013 to May 2023**, covering three sectors:
+* Rural
+* Urban
+* Rural + Urban (Combined)
 
-**The dataset contains different categories, such as:**
+**Key Categories Included:**
+* Food and Beverages (Cereals, Vegetables, Fruits, Milk and Milk Products, Meat and Fish)
+* Clothing and Footwear
+* Housing
+* Fuel and Light
+* Healthcare
+* Transportation
+* Education
+* Other Goods and Services
 
-Food and Beverages
-Cereals
-Vegetables
-Fruits
-Milk and Milk Products
-Meat and Fish
-Clothing and Footwear
-Housing
-Fuel and Light
-Healthcare
-Transportation
-Education
-Other Goods and Services
-Data Cleaning and Preparation
+---
 
-**Before starting the analysis, I prepared the dataset to make it suitable for calculations.**
+## **Data Cleaning and Preparation**
 
-The following steps were performed:
+Before starting the analysis, I prepared the dataset to ensure accurate calculations:
+* Checked the dataset for missing values and handled them using the methods documented in the Excel workbook.
+* Organized the data chronologically by year, month, and sector.
+* Created broader categories (buckets) by combining similar items.
+* Used Excel formulas and Pivot Tables to summarize metrics.
+* Built separate worksheets for each analytical question.
+* Preserved the original raw data in a separate sheet for reference and validation.
 
-Checked the dataset for missing values.
-Handled missing values using the methods explained in the Excel workbook.
-Organized the data by year, month, and sector.
-Created broader categories by combining similar products.
-Used Excel formulas and Pivot Tables to summarize the data.
-Created separate worksheets for each question.
+---
 
-**The original data was kept separately so that it could be compared with the cleaned data whenever required.**
+## **Project Questions and Analysis**
 
-**Project Questions and Analysis**
+### **Question 1: Which category contributes the most to CPI?**
 
-**Question 1: Which category contributes the most to CPI?**
+**Objective:**  
+Identify which broader category had the highest contribution based on the latest available month's data.
 
-Objective
+**Methodology:**  
+Using **May 2023** CPI data, I combined similar products into broader categories:
+* **Food:** Cereals, vegetables, fruits, milk, meat, and other food products
+* **Energy:** Fuel and transportation-related categories
+* **Essential Services:** Housing, education, and household services
+* **Other Groups:** Health, Apparel, and Miscellaneous
 
-The first question was to identify which broader category had the highest contribution based on the latest available month's data.
+After creating these buckets, I calculated each category's percentage share based on combined index values, ensuring the total added up to **100%**.
 
-What I Did
+**Observation (Rural + Urban Combined):**
 
-I used the CPI data for May 2023.
+| Category | Share (%) |
+| :--- | :--- |
+| **Food** | **49.56%** |
+| Apparel | 11.89% |
+| Miscellaneous | 11.77% |
+| Essential Services | 11.34% |
+| Health | 7.97% |
+| Energy | 7.47% |
 
-I combined similar products into broader categories.
+**Conclusion:**  
+**Food** was the largest category in this calculation, accounting for nearly half of the combined category index values used in this analysis. *(Note: These percentages represent shares calculated in my Excel workbook, not official CPI expenditure weights.)*
 
-For example:
+---
 
-Food includes cereals, vegetables, fruits, milk, meat, and other food products.
-Energy includes fuel and transportation-related categories.
-Essential Services includes housing, education, and household services.
-Other groups include Health, Apparel, and Miscellaneous.
+### **Question 2: Which year had the highest year-on-year inflation?**
 
-After creating these categories, I calculated their percentage shares based on the combined index values.
+**Objective:**  
+Analyze how inflation changed annually starting from 2017, identify the year with the highest inflation, and explore possible contributing factors.
 
-I made sure the percentages added up to 100%.
+**Methodology:**  
+Using combined Rural + Urban CPI data, I summarized yearly values with Pivot Tables, calculated the average General CPI Index per year, and computed the Year-on-Year (Y-o-Y) percentage increase:
 
-**Observation**
+`Inflation (%) = ((Current Year CPI - Previous Year CPI) / Previous Year CPI) × 100`
 
-For the combined Rural + Urban sector:
+**Observation:**
+* **2021 Annual Average CPI Growth:** ~5.81%
+* **2022 Annual Average CPI Growth:** ~6.62%
 
-Food: 49.56%
-Apparel: 11.89%
-Miscellaneous: 11.77%
-Essential Services: 11.34%
-Health: 7.97%
-Energy: 7.47%
+Among the years analyzed from 2017 to 2022, the highest annual average growth was recorded in **2022**.
 
-Food had the highest share among all the broader categories.
+**Possible Reasons for High Inflation in 2022:**
+* Surge in global crude oil prices
+* Higher transportation and fuel costs
+* Post-COVID-19 supply chain disruptions
+* Rising food and international commodity prices
+* Global economic impact of the Russia-Ukraine conflict
 
-**Conclusion**
+**Conclusion:**  
+**2022** recorded the highest annual average CPI growth in this analysis, indicating that the overall price level rose faster in 2022 compared to the other years studied.
 
-Food was the largest category in my calculation.
+---
 
-This shows that food-related products formed a major portion of the combined category index values used in this analysis.
+### **Question 3: Month-on-Month Food Inflation Analysis**
 
-These percentages represent the shares calculated in my Excel workbook, not the official CPI expenditure weights.
+**Objective:**  
+Analyze changes in food prices over the 12-month period ending **May 2023** to identify the highest and lowest inflation months and examine individual food categories.
 
-**Question 2: Which year had the highest year-on-year inflation?**
-Objective
+**Methodology:**  
+Using combined Rural + Urban CPI data from **June 2022 to May 2023**, I calculated month-on-month percentage changes across the broader Food category and individual items (Cereals, Vegetables, Fruits, Milk, Meat and Fish, Eggs, Oils and Fats, and Spices) in two separate worksheets:
 
-The second question was to analyze how inflation changed every year starting from 2017.
+`Monthly Inflation (%) = ((Current Month CPI - Previous Month CPI) / Previous Month CPI) × 100`
 
-The goal was to identify the year with the highest inflation and understand the possible reasons behind it.
+**Observation:**
+* **Broader Food Category:**
+  * **Highest Monthly Increase:** May 2023 (**+0.76%**)
+  * **Largest Monthly Decrease:** February 2023 (**-0.59%**)
+* **Individual Food Categories:**
+  * **Spices** recorded the largest positive sum of monthly percentage changes.
+  * **Oils and Fats** recorded the largest negative sum of monthly percentage changes.
 
-**What I Did**
+**Conclusion:**  
+Food inflation fluctuated noticeably throughout the year, with some categories driving upward price pressure while others experienced declines.
 
-I selected the combined Rural + Urban CPI data.
+---
 
-I calculated the average General CPI Index for each year.
+### **Question 4: Impact of COVID-19 on Inflation**
 
-Then I calculated the percentage increase compared with the previous year.
+**Objective:**  
+Compare inflation trends before, during, and after the COVID-19 pandemic across **Food**, **Healthcare**, and **Essential Services**.
 
-The formula used was:
+**Methodology:**  
+I analyzed CPI data from **2017 to 2022**, segmented into three periods (**Pre-COVID**, **COVID**, and **Post-COVID**), using Pivot Tables to compute average index values for each focus category.
 
-Inflation (%) = ((Current Year CPI - Previous Year CPI) / Previous Year CPI) × 100
+**Observation:**  
+Index values across major categories generally trended upward over time. For example, average combined **Food** category index values were approximately:
+* **2019:** 1,833.06
+* **2020:** 1,985.27
+* **2022:** 2,243.22
 
-I also used Pivot Tables to summarize the yearly CPI values.
+Similar upward movements were observed in Healthcare and Essential Services. Key pandemic-era factors associated with economic shifts included supply chain disruptions, transportation restrictions, changing consumer demand, higher healthcare needs, and elevated production/distribution costs.
 
-**Observation**
+**Conclusion:**  
+The analysis highlights steady increases in the selected CPI category index values across the years surrounding COVID-19. *(Note: This observational trend does not establish that COVID-19 alone caused the price increases.)*
 
-**The analysis showed that:**
+---
 
-Inflation increased at different rates across the years.
-The annual average CPI growth rate was approximately 5.81% in 2021.
-It increased to approximately 6.62% in 2022.
+### **Question 5: Relationship Between Crude Oil Prices and Inflation**
 
-Among the years analyzed from 2017 to 2022, the highest annual average growth was observed in 2022.
+**Objective:**  
+Examine whether changes in imported crude oil prices correlated with changes in India's CPI categories between **2021 and 2023**.
 
-Possible Reasons for High Inflation in 2022
+**Methodology:**  
+Using **24 months** of data (**April 2021 to March 2023**), I applied Excel's `CORREL` function to measure the linear relationship between imported crude oil values and individual CPI categories (where a positive value indicates movement in the same direction and a negative value indicates opposite movement).
 
-**Some possible reasons include:**
+**Observation (Top 5 Positive Correlations):**
 
-Increase in global crude oil prices.
-Higher transportation and fuel costs.
-Supply chain disruptions after COVID-19.
-Increase in food prices.
-Higher international commodity prices.
-Effects of the Russia-Ukraine conflict on global prices.
-Conclusion
+| Category | Correlation |
+| :--- | :--- |
+| **Oils and Fats** | **0.775** |
+| Meat and Fish | 0.773 |
+| Transport and Communication | 0.766 |
+| Recreation and Amusement | 0.699 |
+| Food and Beverages | 0.674 |
 
-The year 2022 recorded the highest annual average CPI growth in my analysis.
+**Conclusion:**  
+Several CPI categories—most notably **Oils and Fats**, **Meat and Fish**, and **Transport and Communication**—showed relatively strong positive correlations with imported crude oil prices during the observed period. *(Note: Correlation indicates association, not necessarily direct causation.)*
 
-This indicates that the overall price level increased faster during 2022 compared with the other years included in the comparison.
+---
 
-**Question 3: Month-on-Month Food Inflation Analysis**
-Objective
+## **Key Findings**
 
-The third question was to analyze changes in food prices over the 12-month period ending May 2023.
+* **Food** held the largest share (**49.56%**) in the latest month's (May 2023) broad-category analysis.
+* **2022** recorded the highest annual average CPI growth (**~6.62%**) among the years analyzed (2017–2022).
+* Month-on-month food prices varied across the year ending May 2023, peaking in **May 2023 (+0.76%)** and dipping most in **February 2023 (-0.59%)**.
+* Index values for **Food**, **Healthcare**, and **Essential Services** generally increased before, during, and after the COVID-19 pandemic period.
+* Imported crude oil values showed strong positive correlations with **Oils and Fats (0.775)**, **Meat and Fish (0.773)**, and **Transport and Communication (0.766)**.
 
-The main goals were:
+---
 
-Identify the month with the highest food inflation.
-Identify the month with the lowest food inflation.
-Understand which individual food categories experienced the biggest price changes.
-What I Did
+## **Skills Gained From This Project**
 
-I selected the combined Rural + Urban CPI data from June 2022 to May 2023.
+* Cleaning and preparing raw datasets & handling missing values
+* Grouping granular items into broader analytical categories
+* Building Pivot Tables and dynamic Excel formulas
+* Calculating Y-o-Y and M-o-M percentage changes
+* Conducting correlation analysis using `CORREL`
+* Interpreting economic data and presenting clear, actionable insights
 
-I calculated the month-on-month percentage change in the broader Food category.
+---
 
-The formula used was:
+## **Overall Project Conclusion**
 
-Monthly Inflation (%) = ((Current Month CPI - Previous Month CPI) / Previous Month CPI) × 100
+This **CPI Inflation Analysis** project provided practical insight into how consumer prices shifted in India over time across food, healthcare, fuel, transportation, and essential services. It strengthened my hands-on Microsoft Excel skills and demonstrated how structured data analysis can be used to answer real-world economic questions.
 
-**I also analyzed individual food categories such as:**
+---
 
-Cereals
-Vegetables
-Fruits
-Milk
-Meat and Fish
-Eggs
-Oils and Fats
-Spices
+## **Project Files (Workbook Worksheets)**
 
-I performed the calculations in two separate worksheets.
+The Excel workbook includes the following tabs:
+* `Raw Data`
+* `Notes`
+* `Cleaned Data`
+* `Broader Categories`
+* `Question 1`
+* `Question 2`
+* `Question 3(a)`
+* `Question 3(b)`
+* `Question 4`
+* `Question 5`
 
-**Observation**
+---
 
-The analysis showed that food prices increased in some months and decreased in others.
+## **Data Sources**
 
-For the broader Food category:
+* **CPI Data:** Provided in the original case-study dataset.
+* **Imported Crude Oil Data:** Petroleum Planning & Analysis Cell (PPAC), as referenced in the workbook.
 
-May 2023 recorded the highest monthly increase of approximately 0.76%.
-February 2023 recorded the largest monthly decrease of approximately 0.59%.
+---
 
-For individual food categories:
+## **About Me**
 
-Spices showed the largest positive sum of monthly percentage changes.
-Oils and Fats showed the largest negative sum of monthly percentage changes.
+* **Name:** Nikunj Goyal
+* **Project:** CPI Inflation Analysis Using Excel
+* **Field:** Data Analytics
+* **Tools:** Microsoft Excel
 
-**Conclusion**
-
-Food inflation did not remain constant throughout the year.
-
-Some food categories experienced higher price increases, while others showed a decline.
-
-This analysis helped me understand how different food items contribute to changes in overall food prices.
-
-**Question 4: Impact of COVID-19 on Inflation**
-Objective
-
-The fourth question was to understand how inflation trends changed before, during, and after the COVID-19 pandemic.
-
-**The main focus was on:**
-
-Food
-Healthcare
-Essential Services
-What I Did
-
-I analyzed CPI data from 2017 to 2022.
-
-I divided the analysis into three periods:
-
-Pre-COVID Period
-COVID Period
-Post-COVID Period
-
-I used Pivot Tables to calculate the average index values for Food, Health, and Essential Services across different years.
-
-I compared the changes to understand how prices moved around the pandemic period.
-
-**Observation**
-
-The analysis showed that the index values of major categories generally increased over time.
-
-For example, the average combined Food category index values were approximately:
-
-2019: 1,833.06
-2020: 1,985.27
-2022: 2,243.22
-
-Similar upward movements were observed in Healthcare and Essential Services.
-
-The pandemic period was associated with several economic challenges, including:
-
-Supply chain disruptions
-Transportation restrictions
-Changes in consumer demand
-Higher healthcare requirements
-Changes in production and distribution costs
-
-These factors may have influenced price movements.
-
-**Conclusion**
-
-The analysis showed increases in the selected CPI category index values during the years surrounding COVID-19.
-
-The results helped me compare price trends before, during, and after the pandemic.
-
-However, this analysis does not establish that COVID-19 alone caused the observed increases.
-
-**Question 5: Relationship Between Crude Oil Prices and Inflation**
-Objective
-
-The fifth question was to understand whether changes in imported crude oil prices were related to changes in CPI categories in India.
-
-The analysis focused on the period from 2021 to 2023.
-
-**What I Did**
-
-I used imported crude oil data and compared it with CPI category values.
-
-The Excel analysis covered 24 months, from April 2021 to March 2023.
-
-I used the CORREL function in Excel to calculate the relationship between crude oil values and different CPI categories.
-
-Correlation helps us understand whether two sets of numbers tend to move in the same direction.
-
-A positive correlation means that both values generally move in the same direction.
-
-A negative correlation means that they generally move in opposite directions.
-
-**Observation**
-
-The five categories with the highest positive correlation values in my analysis were:
-
-Category	Correlation
-Oils and Fats	0.775
-Meat and Fish	0.773
-Transport and Communication	0.766
-Recreation and Amusement	0.699
-Food and Beverages	0.674
-
-Oils and Fats showed the strongest positive correlation with imported crude oil values.
-
-Meat and Fish and Transport and Communication also showed relatively strong positive correlations.
-
-**Conclusion**
-
-The analysis showed that several CPI categories had a positive relationship with imported crude oil values during the selected period.
-
-This suggests that movements in global oil prices may be associated with changes in the prices of certain goods and services.
-
-However, correlation does not necessarily mean that changes in crude oil prices directly caused these price changes.
-
-**Key Findings**
-
-After completing all five questions, I identified the following findings:
-
-Food had the highest share in the latest month's broad-category analysis.
-
-The highest annual average CPI growth among the years analyzed was observed in 2022.
-
-Food prices changed from month to month, with some categories experiencing increases and others decreases.
-
-The index values for Food, Healthcare, and Essential Services generally increased across the years surrounding the COVID-19 pandemic.
-
-Imported crude oil values showed positive correlations with several CPI categories, especially Oils and Fats, Meat and Fish, and Transport.
-
-**Skills Gained From This Project**
-
-By completing this project, I improved my practical knowledge of Microsoft Excel and data analysis.
-
-The main skills I developed include:
-
-Cleaning and preparing datasets
-Handling missing values
-Creating broader categories
-Working with Pivot Tables
-Using Excel formulas
-Calculating percentage changes
-Analyzing monthly and yearly trends
-Performing correlation analysis
-Interpreting data
-Identifying important findings
-Presenting results in understandable language
-Overall Project Conclusion
-
-**This CPI Inflation Analysis project helped me understand how consumer prices changed in India over time.**
-
-By working with CPI data, I was able to identify important trends across food, healthcare, fuel, transportation, and other everyday categories.
-
-I also learned how to compare inflation across different years, study price changes during major events such as COVID-19, and examine the relationship between crude oil prices and consumer prices.
-
-Most importantly, this project helped me develop practical Excel skills and understand how data analysis can be used to answer real-world economic questions.
-
-**Project Files**
-
-**The Excel workbook contains:**
-
-Raw Data
-Notes
-Cleaned Data
-Broader Categories
-Question 1
-Question 2
-Question 3(a)
-Question 3(b)
-Question 4
-Question 5
-
-**All five case-study questions have been analyzed in their respective Excel worksheets.**
-
-**Data Sources**
-CPI data: Provided in the original case-study dataset.
-Imported crude oil data: Petroleum Planning & Analysis Cell (PPAC), as mentioned in the workbook.
-
-**About Me
-
-Name: Nikunj Goyal
-
-Project: CPI Inflation Analysis Using Excel
-
-Field: Data Analytics
-
-Tools: Microsoft Excel**
-
-This project is part of my practical learning journey in Data Analytics.
+*This project is part of my practical learning journey in Data Analytics.*
